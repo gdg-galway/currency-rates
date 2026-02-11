@@ -6,7 +6,7 @@
     "react": "^16.9.0",
     "react-dom": "^16.9.0",
     "react-google-charts": "^3.0.15",
-    "react-scripts": "3.1.1",
+    "react-scripts": "5.0.1",
     "source-map-explorer": "^2.0.1"
   },
   "scripts": {
